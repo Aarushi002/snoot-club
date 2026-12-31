@@ -1,3 +1,9 @@
+/* Keeps the tilted band from widening the page; vertical overflow stays visible. */
+.marquee-clip {
+  overflow-x: clip;
+  padding-block: 0.6rem;
+}
+
 .marquee {
   position: relative;
   z-index: 2;

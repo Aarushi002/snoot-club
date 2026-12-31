@@ -77,6 +77,15 @@
 }
 
 @media (max-width: 560px) {
+  .services-sticky {
+    top: 4.6rem;
+  }
+  .services-hint {
+    display: none;
+  }
+  .size-picker__opt {
+    padding: 0.4rem 0.6rem;
+  }
   .size-picker {
     border-radius: 24px;
     display: grid;

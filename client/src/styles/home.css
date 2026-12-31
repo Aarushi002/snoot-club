@@ -628,7 +628,8 @@
   color: var(--ink-soft);
 }
 .groomer__link {
-  margin-top: 0.6rem;
+  margin-top: 0.2rem;
+  padding-block: 0.6rem;
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
@@ -695,5 +696,12 @@
   .cta__box {
     grid-template-columns: 1fr;
     justify-items: start;
+  }
+}
+
+/* Phones held sideways: keep the mascot from filling the whole screen. */
+@media (max-height: 520px) and (orientation: landscape) {
+  .hero__stage {
+    max-width: 300px;
   }
 }

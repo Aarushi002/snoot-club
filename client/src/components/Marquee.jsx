@@ -14,10 +14,12 @@ export default function Marquee({ items, tone = 'butter', tilt = -2, reverse = f
   );
 
   return (
-    <div className={`marquee tone-${tone} ${reverse ? 'marquee--reverse' : ''}`} style={{ '--tilt': `${tilt}deg` }}>
-      <div className="marquee__track">
-        {row(false)}
-        {row(true)}
+    <div className="marquee-clip">
+      <div className={`marquee tone-${tone} ${reverse ? 'marquee--reverse' : ''}`} style={{ '--tilt': `${tilt}deg` }}>
+        <div className="marquee__track">
+          {row(false)}
+          {row(true)}
+        </div>
       </div>
     </div>
   );

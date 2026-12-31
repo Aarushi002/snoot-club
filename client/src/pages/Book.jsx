@@ -369,7 +369,9 @@ export default function Book() {
           <p className="eyebrow">
             <span className="dot" /> requests are confirmed by a human
           </p>
-          <h1>book a glow-up</h1>
+          <h1>
+            book a <span className="nowrap">glow-up</span>
+          </h1>
           <p className="book__lede">
             Choose how you want to book, fill in the bits we need, and we’ll get back to you to lock it in. Rather talk?{' '}
             <a href={BUSINESS.phoneHref}>{BUSINESS.phone}</a>

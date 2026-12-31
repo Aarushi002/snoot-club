@@ -209,6 +209,13 @@
 .field--date input {
   max-width: 16rem;
 }
+/* iOS zooms into inputs under 16px; keep them at least that size. */
+@media (max-width: 600px) {
+  .field input,
+  .field textarea {
+    font-size: 16px;
+  }
+}
 
 .field__error {
   color: #b0102a;
@@ -604,12 +611,35 @@
   color: var(--ink-soft);
 }
 
+/* Tablets and phones: shrink to a running estimate pinned to the bottom of the form. */
 @media (max-width: 1000px) {
   .summary {
-    position: relative;
-    top: 0;
-    order: -1;
+    top: auto;
+    bottom: 0.75rem;
+    z-index: 20;
+    padding: 0.55rem 0.6rem 0.55rem 1rem;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+  .summary__dog,
+  .summary__rows,
+  .summary__addons,
+  .summary__note {
     display: none;
+  }
+  .summary__title {
+    font-size: 1.15rem;
+  }
+  .summary__total {
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    gap: 0.6rem;
+  }
+  .summary__total strong {
+    font-size: 1.5rem;
   }
 }
 

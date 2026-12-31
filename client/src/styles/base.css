@@ -33,6 +33,7 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
   scroll-padding-top: 6rem;
 }
 
@@ -168,6 +169,16 @@ textarea {
   border-radius: 999px;
   background: var(--white);
   box-shadow: var(--shadow-sm);
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+@media (max-width: 380px) {
+  .eyebrow {
+    font-size: 0.82rem;
+  }
 }
 
 .eyebrow .dot {
