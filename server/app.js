@@ -23,7 +23,7 @@ export function createApp() {
 
   app.get('/api/health', (req, res) => res.json({ ok: true }));
 
-  app.use('/api', async (req, res, next) => {
+  app.use(['/api/bookings', '/api/staff'], async (req, res, next) => {
     try {
       await connectDb();
       next();
