@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 import { Booking, makeReference } from '../models/Booking.js';
 import { bookingRequest, fieldErrors, statusLookup } from '../lib/schemas.js';
 

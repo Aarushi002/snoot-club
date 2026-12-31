@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import mongoose from 'mongoose';
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 import { Booking } from '../models/Booking.js';
 import { checkStaffPassword, clearSession, issueSession, requireStaff } from '../lib/auth.js';
 import { fieldErrors, staffDecision, staffLogin } from '../lib/schemas.js';
