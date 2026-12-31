@@ -1,0 +1,107 @@
+.snoot {
+  overflow: visible;
+}
+
+.snoot__head {
+  transform-origin: 110px 190px;
+  animation: snoot-bob 4.2s ease-in-out infinite;
+}
+
+.snoot--lost .snoot__head {
+  animation: snoot-tilt 3.6s ease-in-out infinite;
+}
+
+.snoot__ear {
+  transition: transform 0.45s var(--ease-bounce);
+}
+.snoot__ear--l {
+  transform-origin: 60px 64px;
+  animation: ear-l 5s ease-in-out infinite;
+}
+.snoot__ear--r {
+  transform-origin: 160px 64px;
+  animation: ear-r 5s ease-in-out infinite 0.3s;
+}
+
+.snoot:hover .snoot__ear--l {
+  animation: none;
+  transform: rotate(16deg);
+}
+.snoot:hover .snoot__ear--r {
+  animation: none;
+  transform: rotate(-16deg);
+}
+
+.snoot__eyes {
+  transform-origin: 110px 104px;
+  animation: blink 4.6s infinite;
+}
+
+.snoot__tongue {
+  transform-origin: 110px 154px;
+  animation: pant 0.9s ease-in-out infinite;
+}
+
+@keyframes snoot-bob {
+  0%,
+  100% {
+    transform: rotate(-2deg) translateY(0);
+  }
+  50% {
+    transform: rotate(2.5deg) translateY(-4px);
+  }
+}
+
+@keyframes snoot-tilt {
+  0%,
+  100% {
+    transform: rotate(-12deg);
+  }
+  50% {
+    transform: rotate(10deg);
+  }
+}
+
+@keyframes ear-l {
+  0%,
+  86%,
+  100% {
+    transform: rotate(0);
+  }
+  90% {
+    transform: rotate(10deg);
+  }
+  94% {
+    transform: rotate(-4deg);
+  }
+}
+@keyframes ear-r {
+  0%,
+  86%,
+  100% {
+    transform: rotate(0);
+  }
+  90% {
+    transform: rotate(-10deg);
+  }
+  94% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes blink {
+  0%,
+  92%,
+  100% {
+    transform: scaleY(1);
+  }
+  95% {
+    transform: scaleY(0.08);
+  }
+}
+
+@keyframes pant {
+  50% {
+    transform: scaleY(1.12);
+  }
+}
